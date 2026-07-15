@@ -1,0 +1,41 @@
+h1{
+    color: red;
+}
+body{
+    background-color: black;
+}
+p{
+    color:beige
+}
+h3{
+    color:blueviolet
+}
+.gallary{
+    height:300PX;
+    width:100vw;
+    white-space:nowrap;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    background-color:blue;
+}
+.gallary img{
+    height:200px ;
+    width:300px;
+    border-radius: 20px;
+    margin-right: 20px;
+
+}
+.tralier{
+    height: 300px;
+    width:100vw;
+    white-space: nowrap;
+    overflow-y: scroll;
+    scrollbar-width: none;   
+}
+.tralier video{
+    height:300px;
+    width:300px;
+    border-radius:20px;
+    margin-right: 20px;
+
+}
